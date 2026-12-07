@@ -1,0 +1,3 @@
+segmen,frame,titik,x_kiri_px,y_kiri_px,x_kanan_px,y_kanan_px,selisih_baris_px,disparity_px,f_rectified_px,baseline_mm,kedalaman_cm
+subjek,396,torso,342.00,228.00,322.10,228.45,0.45,19.9000,526.857268,100.00,264.7525
+objek,474,origin,383.90,369.28,327.20,368.41,0.87,56.7000,526.857268,100.00,92.9202

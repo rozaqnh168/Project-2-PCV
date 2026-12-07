@@ -1,0 +1,102 @@
+{
+  "image_size": [
+    640,
+    480
+  ],
+  "inner_corners": [
+    8,
+    6
+  ],
+  "square_mm": 25.0,
+  "baseline": 106.51454359465555,
+  "baseline_unit": "mm",
+  "rectified_focal_px": 526.8572676282207,
+  "detected_pairs": 33,
+  "fit_pairs": [
+    "0000",
+    "0001",
+    "0002",
+    "0003",
+    "0005",
+    "0006",
+    "0007",
+    "0008",
+    "0012",
+    "0013",
+    "0014",
+    "0015",
+    "0019",
+    "0020",
+    "0021",
+    "0022",
+    "0024",
+    "0025",
+    "0026",
+    "0028",
+    "0030",
+    "0031",
+    "0032",
+    "0033",
+    "0037",
+    "0038"
+  ],
+  "skipped": {
+    "0010": "sudut tidak terdeteksi di kiri dan kanan",
+    "0011": "sudut tidak terdeteksi di kiri",
+    "0017": "sudut tidak terdeteksi di kiri",
+    "0018": "sudut tidak terdeteksi di kiri dan kanan",
+    "0027": "sudut tidak terdeteksi di kiri dan kanan",
+    "0034": "sudut tidak terdeteksi di kiri dan kanan",
+    "01": "foto tak terbaca atau resolusi berbeda"
+  },
+  "rejected_fit_pairs_mean_y_px": {
+    "0036": 2.2852747440338135
+  },
+  "fit_outlier_cutoff_px": 1.0,
+  "reprojection_rms_px": {
+    "left": 0.35606190003577753,
+    "right": 0.39445029203435944,
+    "stereo": 0.4487605995448649
+  },
+  "holdout_abs_y_px": {
+    "before": {
+      "mean": 3.3630409240722656,
+      "median": 3.1301956176757812,
+      "p95": 7.616083145141602,
+      "max": 9.426895141601562
+    },
+    "after": {
+      "mean": 0.4999006688594818,
+      "median": 0.2542266845703125,
+      "p95": 1.3908864259719849,
+      "max": 2.4311294555664062
+    },
+    "per_pair": {
+      "0004": {
+        "before_mean": 6.133781433105469,
+        "after_mean": 1.1357921361923218
+      },
+      "0009": {
+        "before_mean": 2.158712148666382,
+        "after_mean": 0.2748444974422455
+      },
+      "0016": {
+        "before_mean": 1.4500528573989868,
+        "after_mean": 0.12880611419677734
+      },
+      "0023": {
+        "before_mean": 3.5017025470733643,
+        "after_mean": 1.097249984741211
+      },
+      "0029": {
+        "before_mean": 3.2349607944488525,
+        "after_mean": 0.20865345001220703
+      },
+      "0035": {
+        "before_mean": 3.6990339756011963,
+        "after_mean": 0.1540578156709671
+      }
+    }
+  },
+  "proof_pair": "0009"
+}
